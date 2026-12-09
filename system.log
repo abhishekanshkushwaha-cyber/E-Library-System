@@ -1,0 +1,14 @@
+import logging
+import os
+
+# Create logs folder
+os.makedirs("logs", exist_ok=True)
+
+# Create system.log
+logging.basicConfig(
+ filename="logs/system.log",
+ level=logging.INFO,
+ format="%(asctime)s - %(levelname)s - %(message)s"
+)
+
+logging.info("Application Started")
